@@ -1,0 +1,21 @@
+  git push origin master
+ 2070  git reset --soft origin/master
+ 2071  git status
+ 2072  git add .
+ 2073  git status
+ 2074  cat git_commands.txt
+ 2075  git commit -m "Clean commit without secret"
+ 2076  git push origin master
+ 2077  clean
+ 2078  clear
+ 2079  git status
+ 2080  git show
+ 2081  git log
+ 2082  clean
+ 2083  clear
+ 2084  git show
+ 2085  git log
+ 2086  clear
+ 2087  history
+ 2088  git push origin master
+ 2089  git show
