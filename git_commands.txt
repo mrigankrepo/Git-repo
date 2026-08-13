@@ -19,3 +19,4 @@
  2087  history
  2088  git push origin master
  2089  git show
+2090   git log
