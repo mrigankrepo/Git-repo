@@ -1,0 +1,24 @@
+pipeline {
+    agent any
+    stages {
+        stage('Build Docker Image') {
+            steps {
+                dir('my-docker-app') {
+                sh 'docker build -t my-app:v1 .'
+            }
+        }
+    }     
+        stage('Deploy Locally') {
+            steps {
+                sh '''
+                    # Agar puraana container chal raha hai toh stop aur remove karo
+                    docker stop app-test || true
+                    docker rm app-test || true
+
+                    # Naya container port 8085 par run karo
+                    docker run -d -p 8085:80 --name app-test my-app:v1
+                '''
+            }
+        }
+    }
+}
