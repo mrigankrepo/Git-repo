@@ -1,7 +1,7 @@
 #!/bin/bash
 
 LOG_FILE="System_Report.log"
-TIMESTAMP=$(date "+%Y-%M-%D %HH:%MM:%SS")
+TIMESTAMP=$(date "+%Y-%m-%d %H:%M:%S")
 
 echo "--------------------------------------" >> "$LOG_FILE"
 echo "System Report Generated At: $TIMESTAMP" >> "$LOG_FILE"
